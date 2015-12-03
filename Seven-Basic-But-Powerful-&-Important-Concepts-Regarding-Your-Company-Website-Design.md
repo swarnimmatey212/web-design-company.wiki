@@ -1,6 +1,7 @@
 These seven concepts will help you out in bringing your company website growth. It will surely workout and can give you good results which can also help your company future. 
 If you are totally depending upon website as a tool to bring your business on higher level then follow these concepts:
  1) Have you updated your website?
+
     In today’s competitive world of technology getting updated the website is most important. Otherwise growth is impossible. You have to be up to date.
 
  2) Does it load faster?
@@ -26,4 +27,4 @@ Keeping in mind with a view of clear and firm goals and an understanding of your
     Does your website rank good enough in the search engine? Do you have any need to increase new keywords or tags? Does your website have any high hits or bounce rate? Does your website contain any unstructured or broken links? If so then you have to restructure your website with some new or unique concepts and with a great comeback in market.
 After redesigning the website it will help you to attract more visitors in a number of ways. Applying modern SEO and strategic internet marketing techniques which will help in ranking your site higher in the search engine result pages. Creating search engine hooks into a newly formed websites much more effective than trying to increase your rankings once a site has been build.
 
-Conclusion is if you haven’t updated your **[website](http://www.procreations.in) **in a few years chances are that you might be missing out on some really great tools and procedures to build your business increase product sales, market your brand, achieve better rankings and increase online reputation. If your answers for most of the questions are NO then take it seriously and think over it.
+Conclusion is if you haven’t updated your **[website](http://www.procreations.in)** in a few years chances are that you might be missing out on some really great tools and procedures to build your business increase product sales, market your brand, achieve better rankings and increase online reputation. If your answers for most of the questions are NO then take it seriously and think over it.
