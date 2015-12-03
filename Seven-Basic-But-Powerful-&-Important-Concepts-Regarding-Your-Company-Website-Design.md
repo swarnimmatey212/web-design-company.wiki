@@ -1,7 +1,6 @@
 These seven concepts will help you out in bringing your company website growth. It will surely workout and can give you good results which can also help your company future. 
 If you are totally depending upon website as a tool to bring your business on higher level then follow these concepts:
  1) Have you updated your website?
-
     In today’s competitive world of technology getting updated the website is most important. Otherwise growth is impossible. You have to be up to date.
 
  2) Does it load faster?
